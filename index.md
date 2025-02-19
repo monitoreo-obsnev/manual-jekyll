@@ -2,7 +2,8 @@
 title: Manual de usuario de MonitorEO-UGR
 ---
 
-# Introducción
+Introducción
+------------
 
 MonitorEO-UGR es una herramienta de análisis de variables derivadas de teledetección satelital basada en Google Earth Engine desarrollada por el Observatorio de Cambio Global de Sierra Nevada (Universidad de Granada).
 

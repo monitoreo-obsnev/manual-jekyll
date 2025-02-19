@@ -4,3 +4,6 @@ author: Observatorio de Cambio Global de Sierra Nevada (OBSNEV)
 description: Manual de usuario de MonitorEO-UGR
 toc:
     enabled: true
+    h_min: 1
+    h_max: 3
+version:          0.1
