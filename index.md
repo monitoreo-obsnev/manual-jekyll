@@ -1,11 +1,9 @@
 ---
 title: Manual de usuario de MonitorEO-UGR
+date: 2025-02-19
+category: Jekyll
+layout: post
 ---
-
-```yaml
-toc:
-    enabled: true
-```
 
 Introducción
 ------------
