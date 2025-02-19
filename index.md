@@ -8,7 +8,7 @@ MonitorEO-UGR es una herramienta de análisis de variables derivadas de teledete
 
 # Interfaz gráfica
 
-![Interfaz gráfica de la herramienta](url)
+![Interfaz gráfica de la herramienta]([url](https://earthengine.google.com/static/images/annotated_playground.png))
 
 # Idioma
 
