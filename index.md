@@ -2,6 +2,11 @@
 title: Manual de usuario de MonitorEO-UGR
 ---
 
+```yaml
+toc:
+    enabled: true
+```
+
 Introducción
 ------------
 
