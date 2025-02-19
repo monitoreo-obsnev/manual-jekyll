@@ -2,3 +2,5 @@ theme: minima
 title: MonitorEO-UGR
 author: Observatorio de Cambio Global de Sierra Nevada (OBSNEV)
 description: Manual de usuario de MonitorEO-UGR
+toc:
+    enabled: true
